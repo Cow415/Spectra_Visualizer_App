@@ -30,3 +30,42 @@
 *.exe
 *.out
 *.app
+
+# Additional files to ignore
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.dylib
+*.app/
+*.dSYM/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# IDE settings
+.vscode/
+.idea/
+
+# Experimental data
+data/raw/
+data/processed/
+results/
+
+# Temporary files
+*.tmp
+*.log
